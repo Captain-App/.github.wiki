@@ -65,7 +65,7 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 If you have any questions about this Privacy Policy, please contact us:
 
 - By email: Jack@captainapp.co.uk
-- By visiting this page on our website: captainapp.co.uk
+- By visiting this page on our website: [captainapp.co.uk]()
 
 This Privacy Policy does not apply to the practices of companies that we do not own
 
